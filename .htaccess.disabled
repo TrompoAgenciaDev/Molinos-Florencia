@@ -1,0 +1,23 @@
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:CDN-LOOP} !cloudflare
+RewriteCond %{REQUEST_URI} !^/.well-known/acme-challenge/
+RewriteCond %{HTTP_HOST} ^(www\.)?molinosflorencia\.com\.ar
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,QSA]
+RewriteBase /
+
+# Redirección interna para productos
+RewriteRule ^producto/([^/]+)$ index.php?page=producto&id=$1 [NC,L,QSA]
+
+# Redirección interna para categorías
+RewriteRule ^categoria/([^/]+)$ index.php?page=categoria&id=$1 [NC,L,QSA]
+
+# Permitir acceso directo a contacto.php
+RewriteCond %{REQUEST_URI} !^/contacto\.php$ [NC]
+
+# Resto de las reglas existentes...
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?page=$1 [NC,L,QSA]
+</IfModule>

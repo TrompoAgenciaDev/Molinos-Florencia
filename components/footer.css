@@ -1,0 +1,131 @@
+.footer {
+  width: 100vw;
+  background-color: var(--color-darkslateblue);
+  padding: 40px 122px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.logo-desktop {
+  display: inline-block;
+}
+.logo-mobile {
+  display: none;
+}
+
+.footer-logo-container {
+  align-self: center;
+  flex-grow: 1;
+}
+
+.footer-column {
+  flex-grow: 2;
+}
+
+.footer-title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: var(--color-white);
+}
+
+.footer-menu-ul {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  padding-inline-start: 0;
+}
+
+.footer-menu-li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.footer-menu-li a {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.icon-socialmedia {
+  margin-right: 20px;
+}
+
+.social-mobile {
+  display: none;
+}
+@media screen and (max-width: 1200px) {
+  .footer {
+    padding: 40px 40px;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .footer {
+    padding: 10px 28px;
+  }
+  .footer-content {
+    align-items: center;
+  }
+  .footer-column {
+    display: none;
+  }
+  .footer-logo-container {
+    flex-grow: 0;
+  }
+  .footer-logo {
+    width: 45px;
+  }
+  .logo-desktop {
+    display: none;
+  }
+  .logo-mobile {
+    display: inline-block;
+  }
+  .social-mobile {
+    display: flex;
+  }
+  .desktop {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .footer {
+    padding: 10px 28px;
+  }
+  .footer-content {
+    align-items: center;
+  }
+  .footer-column {
+    display: none;
+  }
+  .footer-logo-container {
+    flex-grow: 0;
+  }
+  .footer-logo {
+    width: 45px;
+  }
+  .logo-desktop {
+    display: none;
+  }
+  .logo-mobile {
+    display: inline-block;
+  }
+  .social-mobile {
+    display: flex;
+  }
+}

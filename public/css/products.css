@@ -1,0 +1,138 @@
+.prod-cat-title-container {
+  width: 80%;
+  margin-bottom: 40px;
+}
+
+.prod-cat-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 50px;
+  text-decoration: underline;
+  color: rgba(0, 70, 139, 1);
+  margin-bottom: 40px;
+}
+.filter-container {
+  margin-left: 10vw;
+  margin-right: 10vw;
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+.filter-group-container {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+}
+.expandable-filter {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  gap: 20px;
+  align-items: center;
+}
+.filter-expand-text {
+  text-align: center;
+  color: #00468b;
+  font-size: 20px;
+  font-family: Lato;
+  font-weight: 400;
+  line-height: 28px;
+  margin-top: 5px;
+  width: 78px;
+}
+.button-toggle-fitlter {
+  width: 57.46px;
+  height: 57.46px;
+  background: #00468b;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.filter-symbol {
+  /*   color: #fffffd;
+  font-size: 46.34px;
+  font-weight: 400;
+  line-height: 64.88px;
+  word-wrap: break-word; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.filter-pills-container {
+  align-self: center;
+  display: none;
+  overflow: hidden;
+}
+.filter-pill-container {
+  width: auto;
+  height: 38px;
+  padding-left: 34.49px;
+  padding-right: 34.49px;
+  padding-top: 13.8px;
+  padding-bottom: 13.8px;
+  border-radius: 50px;
+  border: 1.72px #00468b solid;
+  justify-content: center;
+  align-items: center;
+  gap: 13.8px;
+  display: inline-flex;
+  cursor: pointer;
+  margin: 8px;
+  color: #00468b;
+}
+.filter-pill-label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19.6px;
+  word-wrap: break-word;
+}
+
+.filter-pill-container:hover {
+  background: #00468b;
+  color: #fff;
+}
+
+.filter-pill-selected {
+  background-color: #fbe29f;
+  color: #00468b;
+}
+
+.fade-in {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+}
+
+@media screen and (max-width: 640px) {
+  .filter-pill-container {
+    width: auto;
+    height: 38px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 13.8px;
+    padding-bottom: 13.8px;
+    border-radius: 50px;
+    border: 1px #00468b solid;
+    gap: 4px;
+    margin: 4px;
+  }
+  .prod-cat-title {
+    font-size: 26px;
+    line-height: 24px;
+  }
+  .filter-pill-label {
+    font-size: 8px;
+    font-weight: 500;
+    line-height: 12px;
+    word-wrap: break-word;
+  }
+}

@@ -1,0 +1,174 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 100vw;
+  height: 230px;
+  background-color: var(--color-gray-200);
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 122px;
+}
+.header-blue {
+  background-color: var(--color-darkslateblue);
+}
+.logo-container {
+  display: flex;
+}
+.logo {
+  /*     width: 150px; */
+  width: 214px;
+}
+.right-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.button-contact {
+  border-radius: var(--br-81xl);
+  background-color: var(--color-darkslateblue);
+  width: 182px;
+  height: 53px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  box-sizing: border-box;
+  font-size: var(--font-size-5xl);
+  color: var(--color-white);
+  cursor: pointer;
+}
+.button-contact:hover {
+  background-color: var(--color-darkslateblue);
+  opacity: 0.8;
+}
+.button-contact-white {
+  background-color: var(--color-white);
+  color: var(--color-darkslateblue);
+}
+.button-contact-white:hover {
+  background-color: var(--color-white);
+  opacity: 0.8;
+}
+.menu-icon-container:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+.search-icon-container {
+  display: flex;
+  gap: 4px;
+}
+#searchResultsMobile,
+#searchResults {
+  position: absolute;
+  top: 137px;
+  left: 0;
+  width: 362px;
+  background-color: white;
+  border: 1px solid #ccc;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+}
+
+#searchResultsMobile {
+  top: 85px;
+  left: 20px !important;
+  z-index: 9999;
+}
+#searchResultsMobile div,
+#searchResults div {
+  text-align: left;
+}
+
+#searchResultsMobile a,
+#searchResults a {
+  display: block;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-decoration: none;
+  color: var(--color-darkslateblue);
+}
+
+.icon-seach {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+#searchInputMobile,
+#searchInput {
+  border: none; /* Elimina el borde predeterminado */
+  border-bottom: 2px solid var(--color-darkslateblue); /* Agrega una línea blanca de 2px en la parte inferior */
+  width: 100%; /* Ocupa todo el ancho disponible */
+  outline: none; /* Elimina el contorno al hacer clic */
+  background-color: transparent; /* Fondo transparente */
+  color: var(--color-darkslateblue); /* Color del texto */
+}
+
+.input-white {
+  color: var(--color-white) !important;
+  border-bottom: 2px solid var(--color-white) !important;
+}
+#searchInputMobile::placeholder,
+#searchInput::placeholder {
+  color: var(
+    --color-darkslateblue
+  ); /* Color del texto del marcador de posición */
+}
+
+.input-white::placeholder {
+  color: var(--color-white) !important;
+}
+#searchInputMobile:focus,
+#searchInput:focus {
+  border-bottom: 2px solid var(--color-darkslateblue); /* Cambia el color de la línea cuando se enfoca */
+}
+
+@media screen and (max-width: 640px) {
+  .header {
+    height: 78px;
+    padding: 0 28px;
+  }
+  .logo {
+    width: 50px;
+  }
+  .search-desktop {
+    display: none;
+  }
+  .button-contact {
+    width: 76px;
+    height: 26px;
+    font-size: 10px;
+    font-weight: 500;
+  }
+  .menu-icon {
+    width: 28px;
+  }
+}
+
+@media screen and (max-device-width: 1024px) and (orientation: landscape) {
+  .header {
+    height: 78px;
+    padding: 0 28px;
+  }
+  .logo {
+    width: 50px;
+  }
+  .search-desktop {
+    display: none;
+  }
+  .button-contact {
+    width: 76px;
+    height: 26px;
+    font-size: 10px;
+    font-weight: 500;
+  }
+  .menu-icon {
+    width: 28px;
+  }
+}

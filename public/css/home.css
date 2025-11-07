@@ -1,0 +1,77 @@
+.featured-container {
+  width: 942px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100vw;
+  margin-top: 60px;
+  margin-bottom: 70px;
+}
+
+.featured-container-child {
+  width: 942px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button-more-products {
+  width: 466px;
+  height: 72px;
+  padding-left: 69px;
+  padding-right: 69px;
+  padding-top: 19px;
+  padding-bottom: 19px;
+  background: #00468b;
+  border-radius: 36px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+  cursor: pointer;
+  margin-top: 40px;
+}
+
+.button-more-products:hover {
+  opacity: 0.8;
+}
+
+.cta-home {
+  color: #fffffd;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 33.6px;
+  word-wrap: break-word;
+}
+
+.cat-title {
+  color: #00468b;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 50.4px;
+  text-align: left;
+  text-decoration: underline;
+  align-self: start;
+}
+
+@media screen and (max-width: 640px) {
+  .button-more-products {
+    width: 220px;
+    height: 26px;
+    padding-right: 0px;
+    padding-left: 0;
+    padding-top: 22px;
+  }
+  .cta-home {
+    font-size: 10px;
+    font-weight: 500;
+    width: 100%;
+    text-align: center;
+  }
+  .cat-title {
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    align-self: center;
+  }
+}
