@@ -511,7 +511,7 @@ $products = [
             'url' => 'florencia-aditivo',
             'description' => '',
             'uses' => 'Apto para panificados en general: pan francés, pan de hotel.',
-            'presentation' => '10 KG y Granel',
+            'presentation' => '10 KG',
         ],
     ],
     "premezcla" => [

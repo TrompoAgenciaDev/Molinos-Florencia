@@ -221,7 +221,7 @@ $featuredProducts = [
         'url' => 'multiple-harina-0000',
         'description' => 'A linha de farinhas "0000" abrange uma gama bem definida de produtos, incluindo 0000 e REAL 0000. Conhecidas por sua pureza (teor muito baixo de farelo), brancura e tamanho de partícula, resultam em farinhas de glúten de alta qualidade com uma relação equilibrada entre força e elasticidade.',
         'uses' => 'Pastas secas / frescas, hojaldres, bizcochuelos, budines (masas leudada químicamente), masas finas.',
-        'presentation' => '25 KG y Granel.',
+        'presentation' => '25 KG e Granel.',
     ],
     [
         'title' => 'Seleccionada',
@@ -310,7 +310,7 @@ $elMolinoContent = [
         'images' => 3,
     ],
     [
-        'text' => 'Para alcançar isso, contamos com <span>tecnologia de última geração</span>, mejor “uma capacidade de armazenamento de matéria-prima de mais de 180.000 toneladas, permitindo assim produzir um produto uniforme e manter um padrão de qualidade regular para todo o ano.<br/>
+        'text' => 'Para alcançar isso, contamos com <span>tecnologia de última geração</span>, uma capacidade de armazenamento de matéria-prima de mais de 180.000 toneladas, permitindo assim produzir um produto uniforme e manter um padrão de qualidade regular para todo o ano.<br/>
         Contamos com dois laboratórios de primeira linha, onde são realizadas análises desde a seleção e destino da matéria-prima até o produto acabado.',
         'images' => 4,
     ],
@@ -510,7 +510,7 @@ $products = [
             'url' => 'florencia-aditivo',
             'description' => '',
             'uses' => 'Apropriado para produtos de padaria em geral: pão francês, pão de hotel',
-            'presentation' => '10 KG e Granel',
+            'presentation' => '10 KG',
         ],
     ],
     "premezcla" => [

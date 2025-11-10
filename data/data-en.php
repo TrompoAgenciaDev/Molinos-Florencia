@@ -511,7 +511,7 @@ $products = [
             'url' => 'florencia-aditivo',
             'description' => '',
             'uses' => 'Suitable for general bakery products: French bread, hotel bread',
-            'presentation' => '10 KG and Bulk',
+            'presentation' => '10 KG',
         ],
     ],
     "premezcla" => [
